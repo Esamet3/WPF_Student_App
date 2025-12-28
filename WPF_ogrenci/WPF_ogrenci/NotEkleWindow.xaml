@@ -1,0 +1,21 @@
+﻿<Window x:Class="WPF_ogrenci.NotEkleWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_ogrenci"
+        mc:Ignorable="d"
+        Title="NotEkleWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Öğrenci: ..." x:Name="lblOgrencibilgi" FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+            <TextBlock Text="Ders adı:" FontSize="16" FontWeight="SemiBold" />
+            <TextBox x:Name="txtDersAdi" Margin="0,0,0,10" FontSize="16" FontWeight="SemiBold"/>
+            <TextBlock Text="Vize Notu:" FontSize="16" FontWeight="SemiBold" />
+            <TextBox x:Name="txtVizeNotu" Margin="0,0,0,10" FontSize="16" FontWeight="SemiBold"/>
+            <TextBlock Text="Final Notu:" FontSize="16" FontWeight="SemiBold" />
+            <TextBox x:Name="txtFinalNotu" Margin="0,0,0,10" FontSize="16" FontWeight="SemiBold"/>
+            <Button x:Name="btnNotKaydet" Content="Kaydet" FontFamily="Arial" FontSize="18" FontWeight="SemiBold" Height="40" Background="LightBlue" Click="btnNotKaydet_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
